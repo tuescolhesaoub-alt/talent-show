@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Renders de teste não vão para o Git; o vídeo de pré-visualização (.mp4) vai.
+out/*
+!out/*.mp4
